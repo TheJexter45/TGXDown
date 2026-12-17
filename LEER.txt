@@ -1,0 +1,2 @@
+Despues de compilar el .exe puedes borrar la carpeta del descargador y mover el TGXDown.exe a otro lugar.
+El .exe no necesita la carpeta del proyecto: puedes usarlo libremente.
