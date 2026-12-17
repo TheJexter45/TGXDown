@@ -1,0 +1,36 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# PyInstaller / build outputs
+build/
+dist/
+TGXDown exe/
+*.spec.bak
+
+# Application data and credentials
+config.json
+history.json
+tgxdown.db
+tgdl.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+pyrofork_sessions/
+*.session
+*.session-journal
+.env
+.env.*
+
+# Logs, backups and partial downloads
+*.log
+*.bak
+*.part
+*.part.pos
+downloads/
